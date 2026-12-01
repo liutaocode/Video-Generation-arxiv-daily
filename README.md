@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|null|
+|**2026-11-27**|**Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors**|Zhiyuan Zhang et.al.|[2611.37798](http://arxiv.org/abs/2611.37798)|null|
+|**2026-11-27**|**Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation**|Liang Dong et.al.|[2611.37479](http://arxiv.org/abs/2611.37479)|null|
+|**2026-11-27**|**Social Interaction Video Generation Needs a Social Plan**|Hamza Tahboub et.al.|[2611.37376](http://arxiv.org/abs/2611.37376)|null|
 |**2026-11-27**|**Scene-Graph Steering for Video Diffusion Models**|Leonardo Stoppani et.al.|[2611.37241](http://arxiv.org/abs/2611.37241)|null|
 |**2026-11-27**|**FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation**|Mingju Gao et.al.|[2611.37090](http://arxiv.org/abs/2611.37090)|null|
 |**2026-11-27**|**FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation**|Ziyuan Zhao et.al.|[2611.37049](http://arxiv.org/abs/2611.37049)|null|
@@ -1642,7 +1646,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
