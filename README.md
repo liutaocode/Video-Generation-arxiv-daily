@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|Chaoyue Song et.al.|[2612.04354](http://arxiv.org/abs/2612.04354)|null|
+|**2026-12-02**|**Native Autoregressive Few-step Video Diffusion Model**|Haoyu Wu et.al.|[2612.04334](http://arxiv.org/abs/2612.04334)|null|
+|**2026-12-02**|**DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory**|Min-Seop Kwak et.al.|[2612.04169](http://arxiv.org/abs/2612.04169)|null|
+|**2026-12-02**|**Behavioral Hijacking of World Models**|Shaoyang Zhang et.al.|[2612.04135](http://arxiv.org/abs/2612.04135)|null|
+|**2026-12-02**|**DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation**|Tianle Chen et.al.|[2612.03708](http://arxiv.org/abs/2612.03708)|null|
+|**2026-12-02**|**VideoSGR: Joint Semantic-Geometric Reinforcement for 3D-Consistent Video Generation**|Puxin Yan et.al.|[2612.03521](http://arxiv.org/abs/2612.03521)|null|
+|**2026-12-02**|**Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation**|Jaa-Yeon Lee et.al.|[2612.03240](http://arxiv.org/abs/2612.03240)|null|
+|**2026-12-02**|**LoopT $^3$ : Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction**|Xujie Song et.al.|[2612.03196](http://arxiv.org/abs/2612.03196)|null|
+|**2026-12-02**|**Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D**|Yunyi Chen et.al.|[2612.03175](http://arxiv.org/abs/2612.03175)|null|
+|**2026-12-01**|**LatentDuet: Streaming Autoregressive Video with Edge Generation and Cloud Corrections**|Hao Zhou et.al.|[2612.02544](http://arxiv.org/abs/2612.02544)|null|
+|**2026-12-01**|**CoRest: Multi-View Image Restoration with Geometric Guidance**|Yu-Ju Tsai et.al.|[2612.02445](http://arxiv.org/abs/2612.02445)|null|
+|**2026-12-01**|**PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation**|Binzhu Xie et.al.|[2612.02329](http://arxiv.org/abs/2612.02329)|null|
+|**2026-12-01**|**Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment**|Yuxuan Yan et.al.|[2612.01879](http://arxiv.org/abs/2612.01879)|null|
+|**2026-11-30**|**Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene**|Aoxiang Gu et.al.|[2612.00289](http://arxiv.org/abs/2612.00289)|null|
+|**2026-11-30**|**GRAVITY: Physically Grounded Audio-Visual Object Removal**|Zijun Cui et.al.|[2612.00215](http://arxiv.org/abs/2612.00215)|null|
+|**2026-12-01**|**Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation**|Xu He et.al.|[2611.41909](http://arxiv.org/abs/2611.41909)|null|
+|**2026-11-30**|**DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors**|Junyuan Xiao et.al.|[2611.41907](http://arxiv.org/abs/2611.41907)|null|
+|**2026-11-30**|**Training-free steering of video diffusion models for functional object interaction**|Jaime Corsetti et.al.|[2611.41195](http://arxiv.org/abs/2611.41195)|null|
+|**2026-11-30**|**Will It Render? Learned Attention Steering for Object Presence in Text-to-Video**|Ben Fishman et.al.|[2611.40949](http://arxiv.org/abs/2611.40949)|null|
+|**2026-11-30**|**ClayBench: Evaluating Text-to-Clay-to-Video Generation**|Hohin Kwan et.al.|[2611.40848](http://arxiv.org/abs/2611.40848)|null|
 |**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|null|
 |**2026-11-27**|**Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors**|Zhiyuan Zhang et.al.|[2611.37798](http://arxiv.org/abs/2611.37798)|null|
 |**2026-11-27**|**Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation**|Liang Dong et.al.|[2611.37479](http://arxiv.org/abs/2611.37479)|null|
@@ -1646,7 +1666,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
