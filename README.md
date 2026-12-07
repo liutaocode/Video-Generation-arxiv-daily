@@ -47,7 +47,7 @@
 |**2026-11-30**|**Training-free steering of video diffusion models for functional object interaction**|Jaime Corsetti et.al.|[2611.41195](http://arxiv.org/abs/2611.41195)|null|
 |**2026-11-30**|**Will It Render? Learned Attention Steering for Object Presence in Text-to-Video**|Ben Fishman et.al.|[2611.40949](http://arxiv.org/abs/2611.40949)|null|
 |**2026-11-30**|**ClayBench: Evaluating Text-to-Clay-to-Video Generation**|Hohin Kwan et.al.|[2611.40848](http://arxiv.org/abs/2611.40848)|null|
-|**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|null|
+|**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|**[link](https://github.com/shenouy03/SimShoot)**|
 |**2026-11-27**|**Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors**|Zhiyuan Zhang et.al.|[2611.37798](http://arxiv.org/abs/2611.37798)|null|
 |**2026-11-27**|**Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation**|Liang Dong et.al.|[2611.37479](http://arxiv.org/abs/2611.37479)|null|
 |**2026-11-27**|**Social Interaction Video Generation Needs a Social Plan**|Hamza Tahboub et.al.|[2611.37376](http://arxiv.org/abs/2611.37376)|null|
@@ -56,7 +56,7 @@
 |**2026-11-27**|**FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation**|Ziyuan Zhao et.al.|[2611.37049](http://arxiv.org/abs/2611.37049)|null|
 |**2026-11-26**|**ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?**|Hohin Kwan et.al.|[2611.36565](http://arxiv.org/abs/2611.36565)|null|
 |**2026-11-26**|**EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data**|Hongwei Fan et.al.|[2611.35934](http://arxiv.org/abs/2611.35934)|null|
-|**2026-11-26**|**IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds**|Jia Li et.al.|[2611.35610](http://arxiv.org/abs/2611.35610)|null|
+|**2026-11-26**|**IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds**|Jia Li et.al.|[2611.35610](http://arxiv.org/abs/2611.35610)|**[link](https://github.com/Riga2/IndoorMem)**|
 |**2026-11-25**|**ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**|Yingwei Song et.al.|[2611.35314](http://arxiv.org/abs/2611.35314)|null|
 |**2026-11-25**|**AnyCam: Anything Can Represent Camera for Video Generation**|Weijie Lyu et.al.|[2611.34944](http://arxiv.org/abs/2611.34944)|null|
 |**2026-11-25**|**LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE**|Jiachen An et.al.|[2611.34912](http://arxiv.org/abs/2611.34912)|null|
@@ -95,13 +95,13 @@
 |**2026-11-18**|**EVF-Bench: A Comprehensive Benchmark for E-commerce Visual Effects in Video Generation**|Run Ling et.al.|[2611.24116](http://arxiv.org/abs/2611.24116)|null|
 |**2026-11-18**|**WaveView: The Novel View Is in the Noise**|Kaiwen Wang et.al.|[2611.23994](http://arxiv.org/abs/2611.23994)|null|
 |**2026-11-18**|**ZERITH V2.5: From Predictive Power to Policy Learnability**|Chenxi Han et.al.|[2611.23746](http://arxiv.org/abs/2611.23746)|null|
-|**2026-11-17**|**FastFrames: Video Generation at Interactive Latency**|Gene Chou et.al.|[2611.23226](http://arxiv.org/abs/2611.23226)|null|
+|**2026-11-17**|**FastFrames: Video Generation at Interactive Latency**|Gene Chou et.al.|[2611.23226](http://arxiv.org/abs/2611.23226)|**[link](https://github.com/apple-aiml-research/ml-fastframes)**|
 |**2026-11-17**|**When a Larger Guidance Scale Repairs Text-to-Video Failures and When It Does Not**|Taewon Kang et.al.|[2611.23025](http://arxiv.org/abs/2611.23025)|null|
 |**2026-11-17**|**Evolve in Panorama, Render in View: Panoramic World State Evolution for Video World Models**|Longtao Jiang et.al.|[2611.22733](http://arxiv.org/abs/2611.22733)|null|
 |**2026-11-17**|**BATMoS: Budget-Aware Guidance Allocation for Efficient Video Diffusion**|Zhixu Du et.al.|[2611.22028](http://arxiv.org/abs/2611.22028)|null|
 |**2026-11-16**|**DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects**|Yiming Dou et.al.|[2611.22001](http://arxiv.org/abs/2611.22001)|null|
 |**2026-11-16**|**SciWorldBench: Do Video World Models Really Understand Scientific Experiments?**|Xue Yang et.al.|[2611.20899](http://arxiv.org/abs/2611.20899)|null|
-|**2026-11-15**|**PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation**|Jianwen Wu et.al.|[2611.20307](http://arxiv.org/abs/2611.20307)|null|
+|**2026-11-15**|**PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation**|Jianwen Wu et.al.|[2611.20307](http://arxiv.org/abs/2611.20307)|**[link](https://github.com/EcoAI-Group/pocoattn)**|
 |**2026-11-14**|**ResWAM: Learning What Changes, Not What Stays, for World-Action Models**|Chongyu Fan et.al.|[2611.19559](http://arxiv.org/abs/2611.19559)|null|
 |**2026-11-13**|**Découpage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation**|Yifan Wang et.al.|[2611.18866](http://arxiv.org/abs/2611.18866)|null|
 |**2026-11-13**|**JVT: Just Video Transformer makes pixel-space video diffusion simple**|Jianjun Zhou et.al.|[2611.18549](http://arxiv.org/abs/2611.18549)|null|
@@ -163,7 +163,7 @@
 |**2026-10-22**|**PhysTrace: Interpretable Temporal Evaluation of Physical Consistency in Video Generative Models**|Taekoan Yoo et.al.|[2610.31429](http://arxiv.org/abs/2610.31429)|null|
 |**2026-10-22**|**DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models**|Adam Lee et.al.|[2610.30781](http://arxiv.org/abs/2610.30781)|null|
 |**2026-10-21**|**Latent Space Jam: Layout Guided Video Synthesis**|Asaf Joseph et.al.|[2610.30390](http://arxiv.org/abs/2610.30390)|null|
-|**2026-10-21**|**Self-Distilling Future Video Representations for World Action Models**|Huiwon Jang et.al.|[2610.30320](http://arxiv.org/abs/2610.30320)|null|
+|**2026-10-21**|**Self-Distilling Future Video Representations for World Action Models**|Huiwon Jang et.al.|[2610.30320](http://arxiv.org/abs/2610.30320)|**[link](https://github.com/suhyeok-jang/FRED)**|
 |**2026-10-21**|**RealMe: Immersive Volumetric Video from Minimal Captures**|Chenxu Zhou et.al.|[2610.30023](http://arxiv.org/abs/2610.30023)|null|
 |**2026-10-21**|**Looking Ahead: Modeling Future Evolution in Autoregressive Video Generation**|Ruopeng Gao et.al.|[2610.29989](http://arxiv.org/abs/2610.29989)|null|
 |**2026-10-21**|**CausalAlign: Causal Alignment of Video Generation Models for Consistent Ego-Motion**|Kai Zhu et.al.|[2610.29915](http://arxiv.org/abs/2610.29915)|null|
@@ -338,7 +338,7 @@
 |**2026-09-08**|**EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders**|Xinghao Wang et.al.|[2609.03629](http://arxiv.org/abs/2609.03629)|null|
 |**2026-09-03**|**The Attention Triangle in Audio-Video Models**|Sagi Polaczek et.al.|[2609.03586](http://arxiv.org/abs/2609.03586)|**[link](https://github.com/SagiPolaczek/The-Attention-Triangle)**|
 |**2026-09-03**|**LeanGRPO: Eliminating Redundant Recomputation in Diffusion RL**|Sijie Wang et.al.|[2609.03528](http://arxiv.org/abs/2609.03528)|null|
-|**2026-09-02**|**Thinking in Pictures: A Systematic Benchmark for Reasoning-driven Image Generation**|Yutong Liu et.al.|[2609.02864](http://arxiv.org/abs/2609.02864)|null|
+|**2026-09-02**|**Thinking in Pictures: A Systematic Benchmark for Reasoning-driven Image Generation**|Yutong Liu et.al.|[2609.02864](http://arxiv.org/abs/2609.02864)|**[link](https://github.com/Abbyyyt/RIG-Bench)**|
 |**2026-09-04**|**RoGe: Novel View Synthesis via End-to-End Implicit Reconstruction and Generation**|Xiaolei Lang et.al.|[2609.02847](http://arxiv.org/abs/2609.02847)|**[link](https://github.com/Jerry-locker/RoGe)**|
 |**2026-09-02**|**Spatially Aware World Action Model via Geometric Latent Diffusion**|Javier Alejandro Lopetegui Gonzalez et.al.|[2609.02531](http://arxiv.org/abs/2609.02531)|null|
 |**2026-09-02**|**The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation**|Yichen Liu et.al.|[2609.02367](http://arxiv.org/abs/2609.02367)|**[link](https://github.com/DAGroup-PKU/Temporal-Context-Routing)**|
@@ -425,7 +425,7 @@
 |**2026-07-29**|**Genie Sim PanoWorld: An Infinite Indoor 3D World Generation Pipeline via Panoramic Scene Modeling and Simulation**|Yongxin Su et.al.|[2607.26646](http://arxiv.org/abs/2607.26646)|null|
 |**2026-07-29**|**ContactFlow: A video action conditioning that transfers across embodiments**|Sami Azirar et.al.|[2607.26579](http://arxiv.org/abs/2607.26579)|null|
 |**2026-07-29**|**CineWeaver: Training-Free Reference-Controllable Multi-Shot Long Video Generation for Cinematic Storytelling**|Yuyang Huang et.al.|[2607.26529](http://arxiv.org/abs/2607.26529)|null|
-|**2026-07-28**|**WildShadowRemover: In-the-Wild Video Shadow Removal via Detail-Preserving Video Diffusion Models**|Jiamin Xu et.al.|[2607.26203](http://arxiv.org/abs/2607.26203)|null|
+|**2026-07-28**|**WildShadowRemover: In-the-Wild Video Shadow Removal via Detail-Preserving Video Diffusion Models**|Jiamin Xu et.al.|[2607.26203](http://arxiv.org/abs/2607.26203)|**[link](https://github.com/ylxclimax/WildShadowRemover)**|
 |**2026-07-28**|**Schrödinger's Cat: Probabilistic Representation and Prediction of Potential Scene Kinematics**|Timy Phan et.al.|[2607.25984](http://arxiv.org/abs/2607.25984)|**[link](https://github.com/CompVis/schroedingers_cat)**|
 |**2026-07-28**|**Loss Invariance Determines What Concept Layers Encode: Volume Grounding in Echocardiography**|Hyunkyung Han et.al.|[2607.25748](http://arxiv.org/abs/2607.25748)|null|
 |**2026-07-29**|**I2VShield: An Efficient Proactive Defense Framework against DiT-based Image-to-Video Models**|Yimao Guo et.al.|[2607.25522](http://arxiv.org/abs/2607.25522)|null|
@@ -675,7 +675,7 @@
 |**2026-05-12**|**From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation**|Yajie Li et.al.|[2605.12167](http://arxiv.org/abs/2605.12167)|**[link](https://github.com/LogosRoboticsGroup/MoLA)**|
 |**2026-05-12**|**Single-Shot HDR Recovery via a Video Diffusion Prior**|Chinmay Talegaonkar et.al.|[2605.11628](http://arxiv.org/abs/2605.11628)|**[link](https://github.com/Ufere/Assingment_1)**|
 |**2026-05-11**|**PhyGround: Benchmarking Physical Reasoning in Generative World Models**|Juyi Lin et.al.|[2605.10806](http://arxiv.org/abs/2605.10806)|**[link](https://github.com/NU-World-Model-Embodied-AI/PhyGround)**|
-|**2026-05-11**|**Progressive Photorealistic Simplification**|Adi Rosenthal et.al.|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
+|**2026-05-11**|**Progressive Photorealistic Simplification**|Adi Rosenthal et.al.|[2605.10409](http://arxiv.org/abs/2605.10409)|**[link](https://github.com/Adirosenthal540/Progressive_Photorealistic_Simplification)**|
 |**2026-05-11**|**SocialDirector: Training-Free Social Interaction Control for Multi-Person Video Generation**|Liangyang Ouyang et.al.|[2605.10079](http://arxiv.org/abs/2605.10079)|**[link](https://github.com/Ufere/Assingment_1)**|
 |**2026-05-10**|**Forcing-KV: Hybrid KV Cache Compression for Efficient Autoregressive Video Diffusion Models**|Yicheng Ji et.al.|[2605.09681](http://arxiv.org/abs/2605.09681)|**[link](https://github.com/zju-jiyicheng/Forcing-KV)**|
 |**2026-05-10**|**Any2Any 3D Diffusion Models with Knowledge Transfer: A Radiotherapy Planning Study**|Yuhan Wang et.al.|[2605.09622](http://arxiv.org/abs/2605.09622)|null|
