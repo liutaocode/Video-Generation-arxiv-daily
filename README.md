@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,11 +17,17 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Denoising Predictive Coding: End-to-End Generative World Models**|Dongwon Kim et.al.|[2612.07941](http://arxiv.org/abs/2612.07941)|null|
+|**2026-12-04**|**CodeV: Taming Video Generation via Agentic Coding**|Longbin Ji et.al.|[2612.07890](http://arxiv.org/abs/2612.07890)|null|
+|**2026-12-04**|**Beyond Pixels: Grounding Video World Models with State-Centric Information**|Alyx Liao et.al.|[2612.07837](http://arxiv.org/abs/2612.07837)|null|
+|**2026-12-04**|**OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry**|Jiayi Wu et.al.|[2612.06925](http://arxiv.org/abs/2612.06925)|null|
+|**2026-12-04**|**SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration**|Yujin Ham et.al.|[2612.06916](http://arxiv.org/abs/2612.06916)|null|
+|**2026-12-04**|**PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association**|Chi-Shiang Gau et.al.|[2612.06674](http://arxiv.org/abs/2612.06674)|null|
 |**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|null|
 |**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
 |**2026-12-03**|**DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**|Jinbin Bai et.al.|[2612.06298](http://arxiv.org/abs/2612.06298)|null|
 |**2026-12-03**|**Diffusion-Based View Synthesis Revisited**|Jian Zhang et.al.|[2612.06207](http://arxiv.org/abs/2612.06207)|null|
-|**2026-12-03**|**Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection**|Wei Shang et.al.|[2612.05826](http://arxiv.org/abs/2612.05826)|null|
+|**2026-12-04**|**Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection**|Wei Shang et.al.|[2612.05826](http://arxiv.org/abs/2612.05826)|null|
 |**2026-12-03**|**PRProducer: Automated Video Creation with a Human-Like Creative Workflow**|Tingshu Mou et.al.|[2612.05608](http://arxiv.org/abs/2612.05608)|null|
 |**2026-12-03**|**RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine**|Merav Keidar et.al.|[2612.05501](http://arxiv.org/abs/2612.05501)|null|
 |**2026-12-03**|**InterPlay: Bridging Physical Simulation and Flexible Video Generation**|León Begiristain et.al.|[2612.05419](http://arxiv.org/abs/2612.05419)|null|
@@ -1676,7 +1682,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
