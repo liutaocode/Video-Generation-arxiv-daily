@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation**|Donggang Li et.al.|[2612.13637](http://arxiv.org/abs/2612.13637)|null|
+|**2026-12-08**|**Robust, Then Precise: Making Video Models Great Point Trackers**|Kolja Bauer et.al.|[2612.13468](http://arxiv.org/abs/2612.13468)|null|
+|**2026-12-08**|**WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis**|Junshu Pan et.al.|[2612.13258](http://arxiv.org/abs/2612.13258)|null|
+|**2026-12-08**|**Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting**|Zijia Dai et.al.|[2612.12859](http://arxiv.org/abs/2612.12859)|null|
+|**2026-12-08**|**RfM: Zero-Shot Rigging from Video Diffusion Models**|Shuohan Tao et.al.|[2612.12264](http://arxiv.org/abs/2612.12264)|null|
+|**2026-12-07**|**EdenLive: Real-Time Generative Rendering from Any Visual Reference**|Zehuan Huang et.al.|[2612.11880](http://arxiv.org/abs/2612.11880)|null|
 |**2026-12-07**|**UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views**|Tingjun Li et.al.|[2612.10796](http://arxiv.org/abs/2612.10796)|null|
 |**2026-12-07**|**LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**|Hongyu Yan et.al.|[2612.10559](http://arxiv.org/abs/2612.10559)|null|
 |**2026-12-07**|**EvECam: Joint Frame Synthesis and Exposure Fusion with Events and Video Diffusion**|Kevin Tandi et.al.|[2612.10375](http://arxiv.org/abs/2612.10375)|null|
@@ -26,7 +32,7 @@
 |**2026-12-06**|**CamPrompt: Camera-Controlled Video-to-Video Generation from Text Prompt**|Xinhao Liu et.al.|[2612.09374](http://arxiv.org/abs/2612.09374)|null|
 |**2026-12-06**|**Upshot: Measuring and Repairing Action Consequences in Game World Models**|Xi He et.al.|[2612.09260](http://arxiv.org/abs/2612.09260)|null|
 |**2026-12-05**|**EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation**|Dake Zhong et.al.|[2612.08581](http://arxiv.org/abs/2612.08581)|null|
-|**2026-12-05**|**GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion**|Tanushree Banerjee et.al.|[2612.08438](http://arxiv.org/abs/2612.08438)|null|
+|**2026-12-08**|**GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion**|Tanushree Banerjee et.al.|[2612.08438](http://arxiv.org/abs/2612.08438)|null|
 |**2026-12-04**|**AVANT: Agentic Audio-Video Editing with Attention Control**|Wen Zhang et.al.|[2612.08199](http://arxiv.org/abs/2612.08199)|null|
 |**2026-12-04**|**Denoising Predictive Coding: End-to-End Generative World Models**|Dongwon Kim et.al.|[2612.07941](http://arxiv.org/abs/2612.07941)|null|
 |**2026-12-04**|**CodeV: Taming Video Generation via Agentic Coding**|Longbin Ji et.al.|[2612.07890](http://arxiv.org/abs/2612.07890)|null|
@@ -1693,7 +1699,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
