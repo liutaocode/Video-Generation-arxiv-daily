@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Out of Nowhere: Geometry-Grounded, Training-Free Insertion of Vulnerable Road Users for Stress-Testing Driving Models**|Nima Sedaghat et.al.|[2612.14180](http://arxiv.org/abs/2612.14180)|null|
 |**2026-12-08**|**FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation**|Donggang Li et.al.|[2612.13637](http://arxiv.org/abs/2612.13637)|null|
 |**2026-12-08**|**Robust, Then Precise: Making Video Models Great Point Trackers**|Kolja Bauer et.al.|[2612.13468](http://arxiv.org/abs/2612.13468)|null|
 |**2026-12-08**|**WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis**|Junshu Pan et.al.|[2612.13258](http://arxiv.org/abs/2612.13258)|null|
@@ -1699,7 +1700,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
