@@ -17,8 +17,25 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**|Qi Wu et.al.|[2612.22925](http://arxiv.org/abs/2612.22925)|null|
+|**2026-12-14**|**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**|Khiem Vuong et.al.|[2612.22924](http://arxiv.org/abs/2612.22924)|null|
+|**2026-12-14**|**StreamPart: Fine-Grained and Dynamic Pipeline Partitioning for Multi-GPU Streaming Video Diffusion**|Han Meng et.al.|[2612.22465](http://arxiv.org/abs/2612.22465)|null|
+|**2026-12-14**|**Code-as-VAE: Executable Program Latents for Video Reconstruction**|Hongzhu Yi et.al.|[2612.22347](http://arxiv.org/abs/2612.22347)|null|
+|**2026-12-14**|**GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space**|Sibing Yang et.al.|[2612.22137](http://arxiv.org/abs/2612.22137)|null|
+|**2026-12-14**|**SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation**|Yunfeng Wu et.al.|[2612.22110](http://arxiv.org/abs/2612.22110)|null|
+|**2026-12-14**|**Reshaping RoPE Phase of Sink Frames for Consistent Autoregressive Video Generation**|Shuai Ma et.al.|[2612.21777](http://arxiv.org/abs/2612.21777)|null|
+|**2026-12-14**|**CanoST: Learning Canonical Generative States for Continuous Space-Time Video Super-Resolution**|Geunhyuk Youk et.al.|[2612.21557](http://arxiv.org/abs/2612.21557)|null|
+|**2026-12-13**|**SurgForecast: Motion-Aware Adaptation of Video Priors for 3D Surgical Instrument Forecasting**|Adway Kanhere et.al.|[2612.21190](http://arxiv.org/abs/2612.21190)|null|
+|**2026-12-13**|**Spatially-Grounded Long Video Generation with Self Geometry Forcing**|Chenguo Lin et.al.|[2612.21014](http://arxiv.org/abs/2612.21014)|null|
+|**2026-12-13**|**GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation**|Ya Gao et.al.|[2612.20925](http://arxiv.org/abs/2612.20925)|null|
+|**2026-12-13**|**Minimax H3 Restyle: Taming 33B Video Generation Models for Content-Preserving Style Transfer**|Shiwen Zhang et.al.|[2612.20806](http://arxiv.org/abs/2612.20806)|null|
+|**2026-12-12**|**Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR**|Eli Underwood et.al.|[2612.20292](http://arxiv.org/abs/2612.20292)|null|
+|**2026-12-12**|**Can Video Generation Models Really Learn to Reason?**|Hongji Chen et.al.|[2612.19990](http://arxiv.org/abs/2612.19990)|null|
+|**2026-12-12**|**LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation**|Silpa Vadakkeeveetil Sreelatha et.al.|[2612.19919](http://arxiv.org/abs/2612.19919)|null|
+|**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|null|
+|**2026-12-11**|**From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**|Andrija Petrović et.al.|[2612.18661](http://arxiv.org/abs/2612.18661)|null|
 |**2026-12-10**|**SoPhy: Physically Plausible Video Generation via Self-Distillation**|Md Haider Zama et.al.|[2612.17344](http://arxiv.org/abs/2612.17344)|null|
-|**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|**[link](https://github.com/cdfan0627/Agentic-Video-Motion-Editing)**|
+|**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|null|
 |**2026-12-10**|**Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera**|Ahmed Bourouis et.al.|[2612.16863](http://arxiv.org/abs/2612.16863)|null|
 |**2026-12-10**|**WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors**|Zeyi Zheng et.al.|[2612.16406](http://arxiv.org/abs/2612.16406)|null|
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[2612.16135](http://arxiv.org/abs/2612.16135)|null|
