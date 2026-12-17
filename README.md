@@ -17,6 +17,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**|Chao Liu et.al.|[2612.27215](http://arxiv.org/abs/2612.27215)|null|
+|**2026-12-16**|**AuraWorld: An Agent Harness for Self-Evolving Code to World**|Yaqi Zhao et.al.|[2612.26709](http://arxiv.org/abs/2612.26709)|null|
+|**2026-12-15**|**Agentic Programming of Articulated Motion for Video Authoring and Editing**|Maxwell Jones et.al.|[2612.25288](http://arxiv.org/abs/2612.25288)|null|
 |**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011](http://arxiv.org/abs/2612.25011)|null|
 |**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777](http://arxiv.org/abs/2612.24777)|null|
 |**2026-12-15**|**Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans**|Chenxi Song et.al.|[2612.24569](http://arxiv.org/abs/2612.24569)|null|
@@ -33,7 +36,7 @@
 |**2026-12-13**|**SurgForecast: Motion-Aware Adaptation of Video Priors for 3D Surgical Instrument Forecasting**|Adway Kanhere et.al.|[2612.21190](http://arxiv.org/abs/2612.21190)|null|
 |**2026-12-13**|**Spatially-Grounded Long Video Generation with Self Geometry Forcing**|Chenguo Lin et.al.|[2612.21014](http://arxiv.org/abs/2612.21014)|null|
 |**2026-12-13**|**GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation**|Ya Gao et.al.|[2612.20925](http://arxiv.org/abs/2612.20925)|null|
-|**2026-12-13**|**Minimax H3 Restyle: Taming 33B Video Generation Models for Content-Preserving Style Transfer**|Shiwen Zhang et.al.|[2612.20806](http://arxiv.org/abs/2612.20806)|null|
+|**2026-12-16**|**Minimax H3 Restyle: Taming 33B Video Generation Models for Content-Preserving Style Transfer**|Shiwen Zhang et.al.|[2612.20806](http://arxiv.org/abs/2612.20806)|null|
 |**2026-12-12**|**Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR**|Eli Underwood et.al.|[2612.20292](http://arxiv.org/abs/2612.20292)|null|
 |**2026-12-12**|**Can Video Generation Models Really Learn to Reason?**|Hongji Chen et.al.|[2612.19990](http://arxiv.org/abs/2612.19990)|null|
 |**2026-12-12**|**LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation**|Silpa Vadakkeeveetil Sreelatha et.al.|[2612.19919](http://arxiv.org/abs/2612.19919)|null|
