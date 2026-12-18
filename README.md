@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Hologram detection and dynamic presentation attack for remote identification**|Joris Voerman et.al.|[2612.28398](http://arxiv.org/abs/2612.28398)|null|
+|**2026-12-17**|**Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis**|Yu Jiang et.al.|[2612.28176](http://arxiv.org/abs/2612.28176)|null|
+|**2026-12-17**|**GenLoop: Adaptive Looped Diffusion Transformer for Video Generation**|Shuyao Shang et.al.|[2612.28061](http://arxiv.org/abs/2612.28061)|null|
+|**2026-12-17**|**Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos**|Chengguo Zhang et.al.|[2612.27918](http://arxiv.org/abs/2612.27918)|null|
+|**2026-12-17**|**Can Video Generators Simulate Strategic Behavior?**|Han Yi et.al.|[2612.27842](http://arxiv.org/abs/2612.27842)|null|
 |**2026-12-16**|**Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation**|Chao Liu et.al.|[2612.27215](http://arxiv.org/abs/2612.27215)|null|
 |**2026-12-16**|**AuraWorld: An Agent Harness for Self-Evolving Code to World**|Yaqi Zhao et.al.|[2612.26709](http://arxiv.org/abs/2612.26709)|null|
 |**2026-12-15**|**Agentic Programming of Articulated Motion for Video Authoring and Editing**|Maxwell Jones et.al.|[2612.25288](http://arxiv.org/abs/2612.25288)|null|
@@ -1736,7 +1741,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
