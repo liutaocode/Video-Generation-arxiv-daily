@@ -17,6 +17,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
+|**2026-12-17**|**OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation**|Tahira Kazimi et.al.|[2612.29445](http://arxiv.org/abs/2612.29445)|null|
 |**2026-12-17**|**Hologram detection and dynamic presentation attack for remote identification**|Joris Voerman et.al.|[2612.28398](http://arxiv.org/abs/2612.28398)|null|
 |**2026-12-17**|**Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis**|Yu Jiang et.al.|[2612.28176](http://arxiv.org/abs/2612.28176)|null|
 |**2026-12-17**|**GenLoop: Adaptive Looped Diffusion Transformer for Video Generation**|Shuyao Shang et.al.|[2612.28061](http://arxiv.org/abs/2612.28061)|null|
