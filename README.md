@@ -17,6 +17,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**PhysEvent: Learning Physical Dynamics from Privileged Event Observations**|Shuo Zhang et.al.|[2612.30109](http://arxiv.org/abs/2612.30109)|null|
+|**2026-12-17**|**SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference**|Alosh Denny et.al.|[2612.29673](http://arxiv.org/abs/2612.29673)|null|
 |**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
 |**2026-12-17**|**OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation**|Tahira Kazimi et.al.|[2612.29445](http://arxiv.org/abs/2612.29445)|null|
 |**2026-12-17**|**Hologram detection and dynamic presentation attack for remote identification**|Joris Voerman et.al.|[2612.28398](http://arxiv.org/abs/2612.28398)|null|
