@@ -17,6 +17,17 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**|Yufeng Yuan et.al.|[2612.35525](http://arxiv.org/abs/2612.35525)|null|
+|**2026-12-21**|**GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors**|Heming Zhu et.al.|[2612.35497](http://arxiv.org/abs/2612.35497)|null|
+|**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
+|**2026-12-21**|**View4D: Synchronized Multi-View Video Generation in the Open World**|Yunzhi Yan et.al.|[2612.35197](http://arxiv.org/abs/2612.35197)|null|
+|**2026-12-21**|**Motion Planning Before Pixel Synthesis in Image-to-Video Generation**|Qingran Cai et.al.|[2612.34189](http://arxiv.org/abs/2612.34189)|null|
+|**2026-12-21**|**Distilling World Understanding from Video Generators for Robot Control**|Zhijing Cheng et.al.|[2612.34092](http://arxiv.org/abs/2612.34092)|null|
+|**2026-12-21**|**Experience Prompting: In-context Adaptation to Object Physics in Video Models**|Zitian Tang et.al.|[2612.34022](http://arxiv.org/abs/2612.34022)|null|
+|**2026-12-20**|**Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators**|Quan Dao et.al.|[2612.32684](http://arxiv.org/abs/2612.32684)|null|
+|**2026-12-18**|**Orlando: One Video Generator for Sign Language Production and Understanding**|Alexandru Buburuzan et.al.|[2612.31740](http://arxiv.org/abs/2612.31740)|null|
+|**2026-12-18**|**NeuRender: Photorealistic Generative Rendering from Engine Signals**|Mahesh Reddy et.al.|[2612.31579](http://arxiv.org/abs/2612.31579)|null|
+|**2026-12-18**|**Video KV Cache Compression via Coverage-Aware Selection**|Kunwoong Kim et.al.|[2612.31482](http://arxiv.org/abs/2612.31482)|null|
 |**2026-12-18**|**PhysEvent: Learning Physical Dynamics from Privileged Event Observations**|Shuo Zhang et.al.|[2612.30109](http://arxiv.org/abs/2612.30109)|null|
 |**2026-12-17**|**SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference**|Alosh Denny et.al.|[2612.29673](http://arxiv.org/abs/2612.29673)|null|
 |**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
