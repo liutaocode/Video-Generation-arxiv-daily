@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Mira-Action: Canonical Visual Action Maps for Robotic World Models**|Zeyuan He et.al.|[2612.36781](http://arxiv.org/abs/2612.36781)|null|
+|**2026-12-22**|**VicoBenchmark: a routing benchmark for commercial video generation, built on large-scale real production tasks**|Deng Weijian et.al.|[2612.36772](http://arxiv.org/abs/2612.36772)|null|
+|**2026-12-22**|**SAX: Advancing Video Diffusion Models for Sequential Action Execution**|Haoyu Wang et.al.|[2612.36432](http://arxiv.org/abs/2612.36432)|null|
+|**2026-12-22**|**Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets**|Jun Dai et.al.|[2612.36424](http://arxiv.org/abs/2612.36424)|null|
+|**2026-12-22**|**Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos**|Ziyu Chen et.al.|[2612.36404](http://arxiv.org/abs/2612.36404)|null|
+|**2026-12-22**|**Code as Memory: Succinct World Modeling for Long-Horizon Video Generation**|Xinyi Chen et.al.|[2612.36366](http://arxiv.org/abs/2612.36366)|null|
+|**2026-12-22**|**VE-Coder: Harnessing Coding Agents for Video Editing**|Zhaoxi Zhang et.al.|[2612.36125](http://arxiv.org/abs/2612.36125)|null|
+|**2026-12-21**|**The Pygmalion Problem in Video Generation Models**|Xujun Che et.al.|[2612.35704](http://arxiv.org/abs/2612.35704)|null|
 |**2026-12-21**|**TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**|Yufeng Yuan et.al.|[2612.35525](http://arxiv.org/abs/2612.35525)|null|
 |**2026-12-21**|**GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors**|Heming Zhu et.al.|[2612.35497](http://arxiv.org/abs/2612.35497)|null|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
@@ -1756,7 +1764,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
