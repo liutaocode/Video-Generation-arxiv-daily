@@ -17,6 +17,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations**|Kyungwon Cho et.al.|[2612.37754](http://arxiv.org/abs/2612.37754)|null|
+|**2026-12-22**|**Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing**|Gal Fiebelman et.al.|[2612.37715](http://arxiv.org/abs/2612.37715)|null|
+|**2026-12-22**|**Ego4Wrist: What the Wrist Sees from Egocentric Videos**|Tomoya Kaichi et.al.|[2612.37306](http://arxiv.org/abs/2612.37306)|null|
 |**2026-12-22**|**Mira-Action: Canonical Visual Action Maps for Robotic World Models**|Zeyuan He et.al.|[2612.36781](http://arxiv.org/abs/2612.36781)|null|
 |**2026-12-22**|**VicoBenchmark: a routing benchmark for commercial video generation, built on large-scale real production tasks**|Deng Weijian et.al.|[2612.36772](http://arxiv.org/abs/2612.36772)|null|
 |**2026-12-22**|**SAX: Advancing Video Diffusion Models for Sequential Action Execution**|Haoyu Wang et.al.|[2612.36432](http://arxiv.org/abs/2612.36432)|null|
