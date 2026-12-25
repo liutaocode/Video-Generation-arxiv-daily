@@ -17,6 +17,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
 |**2026-12-24**|**World2Code: Rethinking the Role of Video Diffusion in Code World Models**|Xuechen Wang et.al.|[2612.41084](http://arxiv.org/abs/2612.41084)|null|
 |**2026-12-24**|**Plan Where You Can Predict: Continuous Visual Semantics for Video Generation**|Ye Tian et.al.|[2612.41068](http://arxiv.org/abs/2612.41068)|null|
 |**2026-12-24**|**HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction**|Shaocong Dong et.al.|[2612.40471](http://arxiv.org/abs/2612.40471)|null|
