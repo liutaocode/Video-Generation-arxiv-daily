@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**World2Code: Rethinking the Role of Video Diffusion in Code World Models**|Xuechen Wang et.al.|[2612.41084](http://arxiv.org/abs/2612.41084)|null|
+|**2026-12-24**|**Plan Where You Can Predict: Continuous Visual Semantics for Video Generation**|Ye Tian et.al.|[2612.41068](http://arxiv.org/abs/2612.41068)|null|
+|**2026-12-24**|**HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction**|Shaocong Dong et.al.|[2612.40471](http://arxiv.org/abs/2612.40471)|null|
 |**2026-12-23**|**PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation**|Tianyi Li et.al.|[2612.38532](http://arxiv.org/abs/2612.38532)|null|
 |**2026-12-22**|**PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model**|Cheng Yang et.al.|[2612.37847](http://arxiv.org/abs/2612.37847)|null|
 |**2026-12-22**|**EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations**|Kyungwon Cho et.al.|[2612.37754](http://arxiv.org/abs/2612.37754)|null|
@@ -28,12 +31,12 @@
 |**2026-12-22**|**Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets**|Jun Dai et.al.|[2612.36424](http://arxiv.org/abs/2612.36424)|null|
 |**2026-12-22**|**Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos**|Ziyu Chen et.al.|[2612.36404](http://arxiv.org/abs/2612.36404)|null|
 |**2026-12-22**|**Code as Memory: Succinct World Modeling for Long-Horizon Video Generation**|Xinyi Chen et.al.|[2612.36366](http://arxiv.org/abs/2612.36366)|null|
-|**2026-12-22**|**VE-Coder: Harnessing Coding Agents for Video Editing**|Zhaoxi Zhang et.al.|[2612.36125](http://arxiv.org/abs/2612.36125)|null|
+|**2026-12-24**|**VE-Coder: Harnessing Coding Agents for Video Editing**|Zhaoxi Zhang et.al.|[2612.36125](http://arxiv.org/abs/2612.36125)|null|
 |**2026-12-21**|**The Pygmalion Problem in Video Generation Models**|Xujun Che et.al.|[2612.35704](http://arxiv.org/abs/2612.35704)|null|
 |**2026-12-21**|**TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models**|Yufeng Yuan et.al.|[2612.35525](http://arxiv.org/abs/2612.35525)|null|
 |**2026-12-21**|**GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors**|Heming Zhu et.al.|[2612.35497](http://arxiv.org/abs/2612.35497)|null|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
-|**2026-12-21**|**View4D: Synchronized Multi-View Video Generation in the Open World**|Yunzhi Yan et.al.|[2612.35197](http://arxiv.org/abs/2612.35197)|null|
+|**2026-12-24**|**View4D: Synchronized Multi-View Video Generation in the Open World**|Yunzhi Yan et.al.|[2612.35197](http://arxiv.org/abs/2612.35197)|null|
 |**2026-12-21**|**Motion Planning Before Pixel Synthesis in Image-to-Video Generation**|Qingran Cai et.al.|[2612.34189](http://arxiv.org/abs/2612.34189)|null|
 |**2026-12-21**|**Distilling World Understanding from Video Generators for Robot Control**|Zhijing Cheng et.al.|[2612.34092](http://arxiv.org/abs/2612.34092)|null|
 |**2026-12-21**|**Experience Prompting: In-context Adaptation to Object Physics in Video Models**|Zitian Tang et.al.|[2612.34022](http://arxiv.org/abs/2612.34022)|null|
@@ -1769,7 +1772,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
