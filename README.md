@@ -74,8 +74,8 @@
 |**2026-12-13**|**Spatially-Grounded Long Video Generation with Self Geometry Forcing**|Chenguo Lin et.al.|[2612.21014](http://arxiv.org/abs/2612.21014)|null|
 |**2026-12-13**|**GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation**|Ya Gao et.al.|[2612.20925](http://arxiv.org/abs/2612.20925)|null|
 |**2026-12-16**|**Minimax H3 Restyle: Taming 33B Video Generation Models for Content-Preserving Style Transfer**|Shiwen Zhang et.al.|[2612.20806](http://arxiv.org/abs/2612.20806)|null|
-|**2026-12-12**|**Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR**|Eli Underwood et.al.|[2612.20292](http://arxiv.org/abs/2612.20292)|null|
-|**2026-12-12**|**Can Video Generation Models Really Learn to Reason?**|Hongji Chen et.al.|[2612.19990](http://arxiv.org/abs/2612.19990)|null|
+|**2026-12-12**|**Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR**|Eli Underwood et.al.|[2612.20292](http://arxiv.org/abs/2612.20292)|**[link](https://github.com/platogrt/platogrt.github.io)**|
+|**2026-12-12**|**Can Video Generation Models Really Learn to Reason?**|Hongji Chen et.al.|[2612.19990](http://arxiv.org/abs/2612.19990)|**[link](https://github.com/Aryia-Behroziuan/References)**|
 |**2026-12-12**|**LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation**|Silpa Vadakkeeveetil Sreelatha et.al.|[2612.19919](http://arxiv.org/abs/2612.19919)|null|
 |**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|null|
 |**2026-12-11**|**From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**|Andrija Petrović et.al.|[2612.18661](http://arxiv.org/abs/2612.18661)|null|
@@ -171,9 +171,9 @@
 |**2026-11-23**|**GeoMVGen: Joint Appearance-Geometry Modeling for Multi-View Video Generation in Robotic Manipulation**|Qiaoqiao Jia et.al.|[2611.31689](http://arxiv.org/abs/2611.31689)|null|
 |**2026-11-23**|**On-Policy Codec Distillation for Efficient All-in-One Video Generation**|Boyang Wang et.al.|[2611.31184](http://arxiv.org/abs/2611.31184)|null|
 |**2026-11-23**|**Diffutoon-2: Toon Shading with Video Diffusion Models**|Yuze Sun et.al.|[2611.30945](http://arxiv.org/abs/2611.30945)|null|
-|**2026-11-24**|**ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild**|Yuxi Wang et.al.|[2611.30597](http://arxiv.org/abs/2611.30597)|null|
+|**2026-11-24**|**ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild**|Yuxi Wang et.al.|[2611.30597](http://arxiv.org/abs/2611.30597)|**[link](https://github.com/vidihand2/vidihand2.github.io)**|
 |**2026-11-23**|**SceneCast: Learning Indoor Scene Synthesis from Curated Synthetic Videos with LLM Reward**|Ziyang Zong et.al.|[2611.30345](http://arxiv.org/abs/2611.30345)|null|
-|**2026-11-23**|**Draft Forcing: Target-guided Speculative Drafting and Learned Verifier for Autoregressive Video Generation**|Chenkai Xu et.al.|[2611.30328](http://arxiv.org/abs/2611.30328)|null|
+|**2026-11-23**|**Draft Forcing: Target-guided Speculative Drafting and Learned Verifier for Autoregressive Video Generation**|Chenkai Xu et.al.|[2611.30328](http://arxiv.org/abs/2611.30328)|**[link](https://github.com/SJTU-DENG-Lab/Draft-Forcing)**|
 |**2026-11-21**|**SANA-Robot: Efficient World Action Model with Hybrid Memory**|Yuyang Zhao et.al.|[2611.28943](http://arxiv.org/abs/2611.28943)|null|
 |**2026-11-21**|**Frozen by the Mean: Early Temporal Guidance Unfreezes Motion in Video Diffusion Models**|Xuanhua Yin et.al.|[2611.28762](http://arxiv.org/abs/2611.28762)|**[link](https://github.com/xuanhuayin/THAW)**|
 |**2026-11-24**|**PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning**|Wonsik Shin et.al.|[2611.28756](http://arxiv.org/abs/2611.28756)|**[link](https://github.com/ceteris11/PSC-Gen)**|
@@ -217,7 +217,7 @@
 |**2026-11-09**|**Beyond Head Importance: Collective Computation in Video Transformers**|Yi Yang et.al.|[2611.11875](http://arxiv.org/abs/2611.11875)|null|
 |**2026-11-08**|**GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching**|Siming Fu et.al.|[2611.11421](http://arxiv.org/abs/2611.11421)|null|
 |**2026-11-08**|**TransArt3D: From Two States to Articulated 3D Reconstruction with Video Transition Priors**|Chenhao Guan et.al.|[2611.11304](http://arxiv.org/abs/2611.11304)|null|
-|**2026-11-07**|**OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention**|Wei Zhang et.al.|[2611.10594](http://arxiv.org/abs/2611.10594)|null|
+|**2026-11-07**|**OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention**|Wei Zhang et.al.|[2611.10594](http://arxiv.org/abs/2611.10594)|**[link](https://github.com/UIUC-MLSys/OneReel)**|
 |**2026-11-06**|**AR-Edit: Training-Free Autoregressive Video Editing without Inversion**|Hovhannes Margaryan et.al.|[2611.09795](http://arxiv.org/abs/2611.09795)|**[link](https://github.com/marghovo/AR-Edit)**|
 |**2026-11-06**|**Trajectory Forcing: Exploiting Diffusion Trajectories for Autoregressive Long Video Generation**|Bohan Wang et.al.|[2611.09096](http://arxiv.org/abs/2611.09096)|null|
 |**2026-11-06**|**UniRGBA: Unifying RGB and Alpha in Pretrained Video Diffusion Models**|Lei Xu et.al.|[2611.09069](http://arxiv.org/abs/2611.09069)|null|
@@ -267,7 +267,7 @@
 |**2026-10-21**|**OccJEPA: Occlusion as Masking for Amodal Video Segmentation**|Genpei Zhang et.al.|[2610.29061](http://arxiv.org/abs/2610.29061)|null|
 |**2026-10-20**|**HorizonComposer: Spatiotemporally Consistent Driving Video Editing with Enriched Traffic Semantics**|Mauricio Soroco et.al.|[2610.28829](http://arxiv.org/abs/2610.28829)|null|
 |**2026-10-20**|**Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs**|Noam Rotstein et.al.|[2610.28632](http://arxiv.org/abs/2610.28632)|null|
-|**2026-10-20**|**AEON: Unifying Video and 3D World Models**|Weiqi Zhang et.al.|[2610.28631](http://arxiv.org/abs/2610.28631)|null|
+|**2026-10-20**|**AEON: Unifying Video and 3D World Models**|Weiqi Zhang et.al.|[2610.28631](http://arxiv.org/abs/2610.28631)|**[link](https://github.com/weiqi-zhang/AEON)**|
 |**2026-10-20**|**Copyright Leakage Detection in AI Generated Videos**|Shaif Chowdhury et.al.|[2610.28524](http://arxiv.org/abs/2610.28524)|null|
 |**2026-10-23**|**StreamEval: Evaluating Interactive Streaming Video Generation Models**|StreamEval Team et.al.|[2610.28402](http://arxiv.org/abs/2610.28402)|null|
 |**2026-10-20**|**KPage: Cross-Block Page Compaction for Hardware-Efficient Sparse Attention**|Junwei Feng et.al.|[2610.28096](http://arxiv.org/abs/2610.28096)|null|
@@ -290,7 +290,7 @@
 |**2026-10-18**|**Meta Inverse Prompting for Video Generative Models**|Yerin Jung et.al.|[2610.24965](http://arxiv.org/abs/2610.24965)|**[link](https://github.com/ueriniuno/MVIP)**|
 |**2026-10-17**|**SpriteStage: Long Horizon Animation Generation via Progressive Scene Programming and Replay**|Zhaoqi Wang et.al.|[2610.24869](http://arxiv.org/abs/2610.24869)|null|
 |**2026-10-17**|**BodyBridge: Grounded Body Layers for Sim-to-Real Translation of Vulnerable Road Users**|Mark Azer et.al.|[2610.24436](http://arxiv.org/abs/2610.24436)|null|
-|**2026-10-16**|**Self-Improving Video-to-Action Models**|Hyunwoo Ryu et.al.|[2610.24177](http://arxiv.org/abs/2610.24177)|null|
+|**2026-10-16**|**Self-Improving Video-to-Action Models**|Hyunwoo Ryu et.al.|[2610.24177](http://arxiv.org/abs/2610.24177)|**[link](https://github.com/tomato1mule/mirror_vp)**|
 |**2026-10-16**|**Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars**|Simon Giebenhain et.al.|[2610.23772](http://arxiv.org/abs/2610.23772)|**[link](https://github.com/SimonGiebenhain/video-diffusion-avatars)**|
 |**2026-10-15**|**AVC-Reward: Event-Centric Audio-Video Consistency Evaluation**|Yuruo Wu et.al.|[2610.22321](http://arxiv.org/abs/2610.22321)|null|
 |**2026-10-15**|**Velox: Spatial Memory Makes World Models Efficient**|Qiuhong Shen et.al.|[2610.22311](http://arxiv.org/abs/2610.22311)|null|
@@ -382,7 +382,7 @@
 |**2026-09-30**|**Waypoint-1.5: A Real-Time Video World Model for Consumer Hardware**|Rajit Rajpal et.al.|[2609.37107](http://arxiv.org/abs/2609.37107)|null|
 |**2026-09-29**|**MotionInsight: Diagnosing Object Motion Deficiencies in Generated Videos**|Jiahao Zhan et.al.|[2609.37030](http://arxiv.org/abs/2609.37030)|null|
 |**2026-09-29**|**Motion Concept Unlearning in Video Diffusion Models**|Ping Liu et.al.|[2609.36832](http://arxiv.org/abs/2609.36832)|null|
-|**2026-09-29**|**Learning via Self-Consistency for Diffusion-based Video Reasoning**|Zhenghao Ni et.al.|[2609.36826](http://arxiv.org/abs/2609.36826)|null|
+|**2026-09-29**|**Learning via Self-Consistency for Diffusion-based Video Reasoning**|Zhenghao Ni et.al.|[2609.36826](http://arxiv.org/abs/2609.36826)|**[link](https://github.com/sc-video-reasoning/sc-video-reasoning.github.io)**|
 |**2026-09-28**|**Enabling Immersive Audio-Visual Experience from Any Video**|Zitong Lan et.al.|[2609.36295](http://arxiv.org/abs/2609.36295)|null|
 |**2026-09-28**|**CoRe: Co-Evolving Reward Models for Mitigating Latent Reward Hacking in Video Diffusion Models**|Zhaolong Su et.al.|[2609.36245](http://arxiv.org/abs/2609.36245)|null|
 |**2026-09-28**|**PDMD: Projected Distribution Matching Distillation for Video Diffusion Models**|Zimo Wang et.al.|[2609.35768](http://arxiv.org/abs/2609.35768)|null|
@@ -415,7 +415,7 @@
 |**2026-09-17**|**Printing the Underdetermined: Materializing Multi-solutionness in Figurative Paintings**|Yutao Ming et.al.|[2609.19782](http://arxiv.org/abs/2609.19782)|null|
 |**2026-09-17**|**Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation**|Guanhua Ji et.al.|[2609.19137](http://arxiv.org/abs/2609.19137)|null|
 |**2026-09-16**|**vidax: A Unified JAX Framework for Video Generative Models on Accelerator Meshes**|Congyue Deng et.al.|[2609.18077](http://arxiv.org/abs/2609.18077)|null|
-|**2026-09-15**|**VOR-Bench: A Human Perception-Driven Benchmark for Video Object Removal**|Haonan Huang et.al.|[2609.16878](http://arxiv.org/abs/2609.16878)|null|
+|**2026-09-15**|**VOR-Bench: A Human Perception-Driven Benchmark for Video Object Removal**|Haonan Huang et.al.|[2609.16878](http://arxiv.org/abs/2609.16878)|**[link](https://github.com/Tele-AI/VOR-Bench)**|
 |**2026-09-14**|**LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows**|Xiaofeng Mao et.al.|[2609.15863](http://arxiv.org/abs/2609.15863)|null|
 |**2026-09-15**|**DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models**|Jing Lyu et.al.|[2609.15570](http://arxiv.org/abs/2609.15570)|null|
 |**2026-09-20**|**CrossDistill: Balancing Quality and Diversity via Trajectory-Level Hybrid Few-Step Distillation**|Yuxi Liu et.al.|[2609.14725](http://arxiv.org/abs/2609.14725)|null|
@@ -443,7 +443,7 @@
 |**2026-09-01**|**CameraEditor: Camera-Controlled Image Editing via Video-Prior Sequential Modeling**|Xin Shen et.al.|[2609.01479](http://arxiv.org/abs/2609.01479)|**[link](https://github.com/King-Wood-Shen/CameraEditor-Home)**|
 |**2026-09-01**|**Physically Plausible Video Generation via Visual-Semantic Chain-of-Events Conditioning**|Zixuan Wang et.al.|[2609.00656](http://arxiv.org/abs/2609.00656)|null|
 |**2026-08-31**|**DreamX-Creator: Democratizing Native Audio-Video Generation at 2K Resolution**|Jiashu Zhu et.al.|[2608.31106](http://arxiv.org/abs/2608.31106)|null|
-|**2026-08-30**|**On the Resilience of Text-to-Video Diffusion Models to Hardware Faults**|Zachary Coalson et.al.|[2608.29598](http://arxiv.org/abs/2608.29598)|null|
+|**2026-08-30**|**On the Resilience of Text-to-Video Diffusion Models to Hardware Faults**|Zachary Coalson et.al.|[2608.29598](http://arxiv.org/abs/2608.29598)|**[link](https://github.com/ztcoalson/T2V-Resilience)**|
 |**2026-08-29**|**Test-Time Scaling for Video Diffusion Models via Diagnosis-Guided Candidate Recycling**|Hangzhou He et.al.|[2608.29322](http://arxiv.org/abs/2608.29322)|**[link](https://github.com/ATH-MaaS/Guided_Editing_for_Adaptive_Recycling_Search)**|
 |**2026-08-29**|**Dancing Stick Figures: An Introductory Dataset for Training Video Generation Models**|Jin Hyuk Cho et.al.|[2608.29123](http://arxiv.org/abs/2608.29123)|null|
 |**2026-08-28**|**Video Generative Models as Geometry Learner**|Haosen Yang et.al.|[2608.28549](http://arxiv.org/abs/2608.28549)|**[link](https://github.com/Creative-Intelligence-Studio/GeoNeXt)**|
@@ -862,7 +862,7 @@
 |**2026-04-06**|**Veo-Act: How Far Can Frontier Video Models Advance Generalizable Robot Manipulation?**|Zhongru Zhang et.al.|[2604.04502](http://arxiv.org/abs/2604.04502)|null|
 |**2026-04-06**|**Beyond Few-Step Inference: Accelerating Video Diffusion Transformer Model Serving with Inter-Request Caching Reuse**|Hao Liu et.al.|[2604.04451](http://arxiv.org/abs/2604.04451)|null|
 |**2026-04-06**|**UENR-600K: A Large-Scale Physically Grounded Dataset for Nighttime Video Deraining**|Pei Yang et.al.|[2604.04402](http://arxiv.org/abs/2604.04402)|null|
-|**2026-04-05**|**DriveVA: Video Action Models are Zero-Shot Drivers**|Mengmeng Liu et.al.|[2604.04198](http://arxiv.org/abs/2604.04198)|null|
+|**2026-04-05**|**DriveVA: Video Action Models are Zero-Shot Drivers**|Mengmeng Liu et.al.|[2604.04198](http://arxiv.org/abs/2604.04198)|**[link](https://github.com/xiaomi-mlab/DriveVA)**|
 |**2026-04-05**|**ATSS: Detecting AI-Generated Videos via Anomalous Temporal Self-Similarity**|Hang Wang et.al.|[2604.04029](http://arxiv.org/abs/2604.04029)|**[link](https://github.com/hwang-cs-ime/ATSS)**|
 |**2026-04-04**|**Rethinking Position Embedding as a Context Controller for Multi-Reference and Multi-Shot Video Generation**|Binyuan Huang et.al.|[2604.03738](http://arxiv.org/abs/2604.03738)|**[link](https://github.com/byhuang123/PoCo)**|
 |**2026-04-04**|**CRAFT: Video Diffusion for Bimanual Robot Data Generation**|Jason Chen et.al.|[2604.03552](http://arxiv.org/abs/2604.03552)|null|
