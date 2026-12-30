@@ -17,7 +17,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-28**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140](http://arxiv.org/abs/2612.45140)|null|
+|**2026-12-29**|**PixelWorld: Physically Consistent Video Generation with Pixel Programming**|Siyuan Ma et.al.|[2612.47147](http://arxiv.org/abs/2612.47147)|null|
+|**2026-12-29**|**ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation**|Xinghua Lou et.al.|[2612.45908](http://arxiv.org/abs/2612.45908)|null|
+|**2026-12-28**|**HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors**|Zimu Zhang et.al.|[2612.45443](http://arxiv.org/abs/2612.45443)|null|
+|**2026-12-28**|**YiMu: Direct Your Avatar in Real Time with Versatile Control**|Yanghao Wang et.al.|[2612.45409](http://arxiv.org/abs/2612.45409)|null|
+|**2026-12-29**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140](http://arxiv.org/abs/2612.45140)|null|
 |**2026-12-28**|**Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality**|Minjae Kim et.al.|[2612.44450](http://arxiv.org/abs/2612.44450)|null|
 |**2026-12-28**|**Does Representation Alignment Make Video Diffusion Models Understand Intuitive Physics Better?**|Tuhin Subhra De et.al.|[2612.44044](http://arxiv.org/abs/2612.44044)|null|
 |**2026-12-27**|**ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation**|Wenqi Ouyang et.al.|[2612.43692](http://arxiv.org/abs/2612.43692)|null|
@@ -28,7 +32,7 @@
 |**2026-12-25**|**Causality Lives Between Steps: What Autoregressive Video Diffusion Needs from Its Past**|Zekun Zhang et.al.|[2612.41961](http://arxiv.org/abs/2612.41961)|null|
 |**2026-12-25**|**SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion**|Ruiqiang Zhang et.al.|[2612.41851](http://arxiv.org/abs/2612.41851)|null|
 |**2026-12-25**|**Channel-Consistent Generative Video Transmission With Adaptive Receiver-Side Refinement**|Xuyang Chen et.al.|[2612.41774](http://arxiv.org/abs/2612.41774)|null|
-|**2026-12-25**|**StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer**|Enzo Vega et.al.|[2612.41771](http://arxiv.org/abs/2612.41771)|null|
+|**2026-12-29**|**StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer**|Enzo Vega et.al.|[2612.41771](http://arxiv.org/abs/2612.41771)|null|
 |**2026-12-24**|**DrivENVS: Generative Novel View Synthesis from Monocular Driving Videos**|Phuc D. A. Nguyen et.al.|[2612.41578](http://arxiv.org/abs/2612.41578)|null|
 |**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
 |**2026-12-24**|**World2Code: Rethinking the Role of Video Diffusion in Code World Models**|Xuechen Wang et.al.|[2612.41084](http://arxiv.org/abs/2612.41084)|null|
