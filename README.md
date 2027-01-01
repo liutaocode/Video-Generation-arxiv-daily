@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Welcome to Video Generation papers! 
 
 <details>
@@ -17,6 +17,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos**|Yuhan Ai et.al.|[2612.50313](http://arxiv.org/abs/2612.50313)|null|
+|**2026-12-31**|**StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation**|Shuhuai Wang et.al.|[2612.49567](http://arxiv.org/abs/2612.49567)|null|
+|**2026-12-30**|**How Little Does a Frozen Video Generator Need to Reconstruct a Real Video? An Agentic Method for Video Inversion**|Anne Harrington et.al.|[2612.49467](http://arxiv.org/abs/2612.49467)|null|
+|**2026-12-30**|**ASTER: Interaction Pretraining for Video World Simulator**|Haoyang Li et.al.|[2612.49319](http://arxiv.org/abs/2612.49319)|null|
 |**2026-12-30**|**IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner**|Lei Huang et.al.|[2612.47745](http://arxiv.org/abs/2612.47745)|null|
 |**2026-12-29**|**EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction**|Kamlin Ekambaram et.al.|[2612.47216](http://arxiv.org/abs/2612.47216)|null|
 |**2026-12-29**|**PixelWorld: Physically Consistent Video Generation with Pixel Programming**|Siyuan Ma et.al.|[2612.47147](http://arxiv.org/abs/2612.47147)|null|
@@ -30,7 +34,7 @@
 |**2026-12-27**|**Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video**|Zhexin Liang et.al.|[2612.43640](http://arxiv.org/abs/2612.43640)|null|
 |**2026-12-26**|**HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction**|David Romero et.al.|[2612.42892](http://arxiv.org/abs/2612.42892)|null|
 |**2026-12-26**|**Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation**|Yihui Qu et.al.|[2612.42579](http://arxiv.org/abs/2612.42579)|null|
-|**2026-12-25**|**FoMo: Generative 4D Morphing for Motion Tracking**|Yuzhuo Ao et.al.|[2612.42019](http://arxiv.org/abs/2612.42019)|null|
+|**2026-12-31**|**FoMo: Generative 4D Morphing for Motion Tracking**|Yuzhuo Ao et.al.|[2612.42019](http://arxiv.org/abs/2612.42019)|null|
 |**2026-12-25**|**Causality Lives Between Steps: What Autoregressive Video Diffusion Needs from Its Past**|Zekun Zhang et.al.|[2612.41961](http://arxiv.org/abs/2612.41961)|null|
 |**2026-12-25**|**SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion**|Ruiqiang Zhang et.al.|[2612.41851](http://arxiv.org/abs/2612.41851)|null|
 |**2026-12-25**|**Channel-Consistent Generative Video Transmission With Adaptive Receiver-Side Refinement**|Xuyang Chen et.al.|[2612.41774](http://arxiv.org/abs/2612.41774)|null|
@@ -1792,7 +1796,7 @@
 |**2023-07-11**|**Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos**|Kun Su et.al.|[2303.16897](http://arxiv.org/abs/2303.16897)|null|
 |**2022-10-06**|**Imagen Video: High Definition Video Generation with Diffusion Models**|Jonathan Ho et.al.|[2210.02303](http://arxiv.org/abs/2210.02303)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
